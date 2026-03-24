@@ -102,4 +102,4 @@ btnVie.grid(row=5,column=3)
 btnLog=Button(MansLogs,text='log',padx='40',pady='20').grid(row=5,column=2)
 
 
-MansLogs.mainloop()
+MansLogs.mainloop()e
